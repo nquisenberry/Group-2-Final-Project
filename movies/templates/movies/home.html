@@ -4,20 +4,81 @@
     <title>CineMatch</title>
 </head>
 <body>
+    <h1>CineMatch</h1>
 
-    <h1>Welcome to CineMatch</h1>
+    <p>
+        <a href="{% url 'movie_create' %}">Add Movie</a> |
+        {% if request.user.is_authenticated %}
+            Logged in as {{ request.user.username }} |
+            <a href="{% url 'logout' %}">Logout</a>
+        {% else %}
+            <a href="{% url 'login' %}">Login</a> |
+            <a href="{% url 'register' %}">Register</a>
+        {% endif %}
+    </p>
 
-    <p>Logged in as: {{ user.username }}</p>
+    <hr>
 
-    <p>Find movie recommendations tailored to your interests.</p>
-
-    {% if user.is_staff %}
-        <p><a href="/admin/">Admin Dashboard</a></p>
+    <h2>Top 5 Recommendations</h2>
+    {% if recommendations %}
+        <ul>
+            {% for score, movie in recommendations %}
+                <li>
+                    <strong>{{ movie.title }}</strong> ({{ movie.release_year }}) - {{ score }}% Match
+                    <br>
+                    {{ movie.mpaa_rating }} | {{ movie.runtime }} min | Genres: {{ movie.genres }}
+                    <br>
+                    {{ movie.description }}
+                    <form method="post" action="{% url 'toggle_favorite' movie.pk %}">
+                        {% csrf_token %}
+                        <button type="submit">Like</button>
+                    </form>
+                </li>
+                <br>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>Like a movie below to see recommendationss</p>
     {% endif %}
 
-    <p><a href="/login/">Login</a></p>
+    {% if tag_scores %}
+        <h3>Your Top Genres </h3>
+        <ul>
+            {% for tag, count in tag_scores.items %}
+                <li>{{ tag|title }}: {{ count }}</li>
+            {% endfor %}
+        </ul>
+    {% endif %}
 
-    <p><a href="/register/">Create Account</a></p>
+    <hr>
 
+    <h2>Movie Catalog</h2>
+    {% if movies %}
+        <ul>
+            {% for movie in movies %}
+                <li>
+                    <strong>{{ movie.title }}</strong> ({{ movie.release_year }})
+                    <br>
+                    {{ movie.mpaa_rating }} | {{ movie.runtime }} min | Genres: {{ movie.genres }}
+                    <br>
+                    {{ movie.description }}
+                    <br>
+                    <form method="post" action="{% url 'toggle_favorite' movie.pk %}">
+                        {% csrf_token %}
+                        {% if movie.id in liked_ids %}
+                            <button type="submit">Unlike</button>
+                        {% else %}
+                            <button type="submit">Like</button>
+                        {% endif %}
+                    </form>
+                    <a href="{% url 'movie_update' movie.pk %}">Edit</a> |
+                    <a href="{% url 'movie_delete' movie.pk %}">Delete</a>
+                </li>
+                <br>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>No movies in the database yet.</p>
+    {% endif %}
 </body>
 </html>

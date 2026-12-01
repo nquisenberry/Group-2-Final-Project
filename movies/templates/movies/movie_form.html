@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ action }} Movie</title>
+</head>
+<body>
+    <h2>{{ action }} Movie</h2>
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Save</button>
+        <a href="{% url 'home' %}">Cancel</a>
+    </form>
+</body>
+</html>
