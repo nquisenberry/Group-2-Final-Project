@@ -2,7 +2,7 @@ from django.shortcuts import render, redirect
 from django.contrib.auth.models import User
 
 from .forms import UserRegistrationForm
-from .models import UserProfile
+from .models import UserProfile, Movie
 
 from django.contrib.auth import authenticate, login
 
@@ -73,4 +73,22 @@ def home(request):
     return render(
         request,
         "movies/home.html"
+    )
+
+def movie_list(request):
+    movies = Movie.objects.all()
+
+    return render(
+        request,
+        "movies/movie_list.html",
+        {"movies": movies}
+    )
+
+def movie_detail(request, movie_id):
+    movie = Movie.objects.get(id=movie_id)
+
+    return render(
+        request,
+        "movies/movie_detail.html",
+        {"movie": movie}
     )
