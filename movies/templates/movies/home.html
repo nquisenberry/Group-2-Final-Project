@@ -5,19 +5,20 @@
 </head>
 <body>
 
-    <h1>Welcome to CineMatch</h1>
+<h1>Welcome to CineMatch</h1>
 
-    <p>Logged in as: {{ user.username }}</p>
+<p>Logged in as: {{ user.username }}</p>
 
-    <p>Find movie recommendations tailored to your interests.</p>
+<p>Find movie recommendations tailored to your interests.</p>
 
-    {% if user.is_staff %}
-        <p><a href="/admin/">Admin Dashboard</a></p>
-    {% endif %}
+<p>
+    <a href="/movies/">Browse Movies</a>
+</p>
 
-    <p><a href="/login/">Login</a></p>
+{% if user.is_staff %}
+    <p><a href="/admin/">Admin Dashboard</a></p>
+{% endif %}
 
-    <p><a href="/register/">Create Account</a></p>
+<p><a href="/login/">Login</a></p>
 
-</body>
-</html>
+<p><a href="/register/">Create Account</a></p>
