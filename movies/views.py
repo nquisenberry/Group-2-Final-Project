@@ -115,3 +115,16 @@ def profile(request):
         "movies/profile.html",
         {"profile": profile}
     )
+
+def add_dislike(request, movie_id):
+
+    movie = Movie.objects.get(id=movie_id)
+
+    profile = request.user.userprofile
+
+    profile.disliked_movies.add(movie)
+
+    return redirect(
+        "movie_detail",
+        movie_id=movie.id
+    )
