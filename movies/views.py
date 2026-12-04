@@ -2,7 +2,7 @@ from django.shortcuts import render, redirect
 from django.contrib.auth.models import User
 from .forms import UserRegistrationForm
 from .models import UserProfile, Movie
-from django.contrib.auth import authenticate, login
+from django.contrib.auth import authenticate, login, logout
 from collections import defaultdict
 from datetime import date
 
@@ -245,3 +245,9 @@ def add_dislike(request, movie_id):
         "movie_detail",
         movie_id=movie.id
     )
+
+def user_logout(request):
+
+    logout(request)
+
+    return redirect("home")
