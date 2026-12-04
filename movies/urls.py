@@ -33,4 +33,10 @@ urlpatterns = [
         views.movie_detail,
         name="movie_detail"
     ),
+
+    path(
+    "movies/<int:movie_id>/favorite/",
+    views.add_favorite,
+    name="add_favorite"
+    ),
 ]
