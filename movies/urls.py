@@ -51,4 +51,10 @@ urlpatterns = [
     views.add_dislike,
     name="add_dislike"
     ),
+
+    path(
+    "recommendations/",
+    views.recommendations,
+    name="recommendations"
+    ),
 ]
