@@ -1,11 +1,9 @@
 from django.shortcuts import render, redirect
 from django.contrib.auth.models import User
-
 from .forms import UserRegistrationForm
 from .models import UserProfile, Movie
-
 from django.contrib.auth import authenticate, login
-
+from collections import defaultdict
 
 def register(request):
 
@@ -114,6 +112,32 @@ def profile(request):
         request,
         "movies/profile.html",
         {"profile": profile}
+    )
+
+def recommendations(request):
+
+    profile = request.user.userprofile
+
+    genre_scores = defaultdict(int)
+
+    for movie in profile.favorite_movies.all():
+
+        genres = movie.genres.split(",")
+
+        for genre in genres:
+            genre_scores[genre.strip()] += 1
+
+    for movie in profile.disliked_movies.all():
+
+        genres = movie.genres.split(",")
+
+        for genre in genres:
+            genre_scores[genre.strip()] -= 1
+
+    return render(
+        request,
+        "movies/recommendations.html",
+        {"genre_scores": dict(genre_scores)}
     )
 
 def add_dislike(request, movie_id):
