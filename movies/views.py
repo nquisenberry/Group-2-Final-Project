@@ -105,3 +105,13 @@ def add_favorite(request, movie_id):
         "movie_detail",
         movie_id=movie.id
     )
+
+def profile(request):
+
+    profile = request.user.userprofile
+
+    return render(
+        request,
+        "movies/profile.html",
+        {"profile": profile}
+    )
