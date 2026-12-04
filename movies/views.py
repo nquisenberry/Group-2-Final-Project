@@ -93,6 +93,7 @@ def movie_detail(request, movie_id):
         {"movie": movie}
     )
 
+@login_required
 def add_favorite(request, movie_id):
 
     movie = Movie.objects.get(id=movie_id)
@@ -236,6 +237,7 @@ def recommendations(request):
     }
 )
 
+@login_required
 def add_dislike(request, movie_id):
 
     movie = Movie.objects.get(id=movie_id)
