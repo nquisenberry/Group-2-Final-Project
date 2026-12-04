@@ -5,6 +5,7 @@ from .models import UserProfile, Movie
 from django.contrib.auth import authenticate, login, logout
 from collections import defaultdict
 from datetime import date
+from django.contrib.auth.decorators import login_required
 
 def register(request):
 
@@ -105,6 +106,7 @@ def add_favorite(request, movie_id):
         movie_id=movie.id
     )
 
+@login_required
 def profile(request):
 
     profile = request.user.userprofile
@@ -115,6 +117,7 @@ def profile(request):
         {"profile": profile}
     )
 
+@login_required
 def recommendations(request):
 
     profile = request.user.userprofile
