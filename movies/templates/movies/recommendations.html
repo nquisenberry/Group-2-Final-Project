@@ -1,44 +1,41 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Recommendation Scores</title>
+    <title>Your Recommendations</title>
 </head>
 <body>
 
-    <h1>Genre Preference Scores</h1>
+    <h1>Your Recommended Movies</h1>
+
+    <p>
+        Based on your favorite and disliked movies,
+        CineMatch recommends:
+    </p>
 
     <ul>
 
-    {% for genre, score in genre_scores.items %}
+    {% for movie, score in recommendations %}
 
         <li>
-            {{ genre }} : {{ score }}
+            <a href="/movies/{{ movie.id }}/">
+                {{ movie.title }}
+            </a>
+        </li>
+
+    {% empty %}
+
+        <li>
+            No recommendations available.
         </li>
 
     {% endfor %}
 
     </ul>
 
-    <h2>Recommended Movies</h2>
-
-<ul>
-
-{% for movie, score in recommendations %}
-
-    <li>
-        {{ movie.title }} (Score: {{ score }})
-    </li>
-
-{% empty %}
-
-    <li>No recommendations available.</li>
-
-{% endfor %}
-
-</ul>
-
     <p>
-        <a href="/profile/">Back to Profile</a>
+        <a href="/profile/">
+            Back to Profile
+        </a>
     </p>
 
 </body>
