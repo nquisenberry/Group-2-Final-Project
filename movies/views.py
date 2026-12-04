@@ -4,6 +4,7 @@ from .forms import UserRegistrationForm
 from .models import UserProfile, Movie
 from django.contrib.auth import authenticate, login
 from collections import defaultdict
+from datetime import date
 
 def register(request):
 
@@ -107,7 +108,7 @@ def add_favorite(request, movie_id):
 def profile(request):
 
     profile = request.user.userprofile
-
+ 
     return render(
         request,
         "movies/profile.html",
@@ -117,6 +118,23 @@ def profile(request):
 def recommendations(request):
 
     profile = request.user.userprofile
+
+    today = date.today()
+
+    age = (
+        today.year
+        - profile.date_of_birth.year
+    )
+
+    if (
+        (today.month, today.day)
+        <
+        (
+            profile.date_of_birth.month,
+            profile.date_of_birth.day
+        )
+    ):
+        age -= 1
 
     genre_scores = defaultdict(int)
 
@@ -152,6 +170,35 @@ def recommendations(request):
 
     for movie in Movie.objects.all():
 
+                # Age filtering
+
+        if age < 13:
+
+            if movie.mpaa_rating not in [
+                "G",
+                "PG"
+            ]:
+                continue
+
+        elif age < 17:
+
+            if movie.mpaa_rating not in [
+                "G",
+                "PG",
+                "PG-13"
+            ]:
+                continue
+
+        elif age < 18:
+
+            if movie.mpaa_rating not in [
+                "G",
+                "PG",
+                "PG-13",
+                "R"
+            ]:
+                continue
+
         # skip already rated movies
         if movie in profile.favorite_movies.all():
             continue
@@ -177,13 +224,14 @@ def recommendations(request):
     )
 
     return render(
-        request,
-        "movies/recommendations.html",
-        {
-            "genre_scores": dict(genre_scores),
-            "recommendations": recommendations[:5]
-        }
-    )
+    request,
+    "movies/recommendations.html",
+    {
+        "age": age,
+        "genre_scores": dict(genre_scores),
+        "recommendations": recommendations[:5]
+    }
+)
 
 def add_dislike(request, movie_id):
 
