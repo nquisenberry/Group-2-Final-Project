@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+</head>
+<body>
+
+    <h1>{{ user.username }}'s Profile</h1>
+
+    <h2>Favorite Movies</h2>
+
+    <ul>
+        {% for movie in profile.favorite_movies.all %}
+
+            <li>{{ movie.title }}</li>
+
+        {% empty %}
+
+            <li>No favorite movies yet.</li>
+
+        {% endfor %}
+    </ul>
+
+    <h2>Disliked Movies</h2>
+
+    <ul>
+        {% for movie in profile.disliked_movies.all %}
+
+            <li>{{ movie.title }}</li>
+
+        {% empty %}
+
+            <li>No disliked movies yet.</li>
+
+        {% endfor %}
+    </ul>
+
+    <p>
+        <a href="/">Home</a>
+    </p>
+
+</body>
+</html>
