@@ -23,6 +23,12 @@ urlpatterns = [
     ),
 
     path(
+    "profile/",
+    views.profile,
+    name="profile"
+    ),
+
+    path(
         "movies/",
         views.movie_list,
         name="movie_list"
