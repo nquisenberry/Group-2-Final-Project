@@ -120,24 +120,69 @@ def recommendations(request):
 
     genre_scores = defaultdict(int)
 
+    # Favorites = +1
     for movie in profile.favorite_movies.all():
 
         genres = movie.genres.split(",")
 
         for genre in genres:
-            genre_scores[genre.strip()] += 1
 
+            genre = genre.strip()
+
+            genre_scores[genre] += 1
+
+            if genre_scores[genre] > 10:
+                genre_scores[genre] = 10
+
+    # Dislikes = -1
     for movie in profile.disliked_movies.all():
 
         genres = movie.genres.split(",")
 
         for genre in genres:
-            genre_scores[genre.strip()] -= 1
+
+            genre = genre.strip()
+
+            genre_scores[genre] -= 1
+
+            if genre_scores[genre] < -10:
+                genre_scores[genre] = -10
+
+    recommendations = []
+
+    for movie in Movie.objects.all():
+
+        # skip already rated movies
+        if movie in profile.favorite_movies.all():
+            continue
+
+        if movie in profile.disliked_movies.all():
+            continue
+
+        score = 0
+
+        genres = movie.genres.split(",")
+
+        for genre in genres:
+
+            genre = genre.strip()
+
+            score += genre_scores.get(genre, 0)
+
+        recommendations.append((movie, score))
+
+    recommendations.sort(
+        key=lambda item: item[1],
+        reverse=True
+    )
 
     return render(
         request,
         "movies/recommendations.html",
-        {"genre_scores": dict(genre_scores)}
+        {
+            "genre_scores": dict(genre_scores),
+            "recommendations": recommendations[:5]
+        }
     )
 
 def add_dislike(request, movie_id):
