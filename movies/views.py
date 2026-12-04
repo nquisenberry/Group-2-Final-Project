@@ -92,3 +92,16 @@ def movie_detail(request, movie_id):
         "movies/movie_detail.html",
         {"movie": movie}
     )
+
+def add_favorite(request, movie_id):
+
+    movie = Movie.objects.get(id=movie_id)
+
+    profile = request.user.userprofile
+
+    profile.favorite_movies.add(movie)
+
+    return redirect(
+        "movie_detail",
+        movie_id=movie.id
+    )
