@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CineMatch Movies</title>
+</head>
+<body>
+
+    <h1>Movie Database</h1>
+
+    <ul>
+
+    {% for movie in movies %}
+
+        <li>
+            <a href="/movies/{{ movie.id }}/">
+                {{ movie.title }}
+            </a>
+        </li>
+
+    {% endfor %}
+
+    </ul>
+
+    <p>
+        <a href="/">Home</a>
+    </p>
+
+</body>
+</html>
