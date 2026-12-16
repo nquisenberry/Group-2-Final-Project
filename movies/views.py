@@ -85,12 +85,32 @@ def movie_list(request):
     )
 
 def movie_detail(request, movie_id):
+
     movie = Movie.objects.get(id=movie_id)
+
+    is_favorite = False
+    is_disliked = False
+
+    if request.user.is_authenticated:
+
+        profile = request.user.userprofile
+
+        is_favorite = profile.favorite_movies.filter(
+            id=movie.id
+        ).exists()
+
+        is_disliked = profile.disliked_movies.filter(
+            id=movie.id
+        ).exists()
 
     return render(
         request,
         "movies/movie_detail.html",
-        {"movie": movie}
+        {
+            "movie": movie,
+            "is_favorite": is_favorite,
+            "is_disliked": is_disliked,
+        }
     )
 
 @login_required
@@ -100,6 +120,10 @@ def add_favorite(request, movie_id):
 
     profile = request.user.userprofile
 
+    # Remove from dislikes if already disliked
+    profile.disliked_movies.remove(movie)
+
+    # Add to favorites
     profile.favorite_movies.add(movie)
 
     return redirect(

@@ -447,3 +447,29 @@ a:hover {
         justify-content: center;
     }
 }
+
+/* Movie Preference Status */
+
+.movie-status {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+/* Already Favorited */
+
+.favorite-status {
+    background-color: #244b34;
+    color: #7ee2a0;
+    border: 1px solid #388b57;
+}
+
+/* Already Disliked */
+
+.dislike-status {
+    background-color: #4b2929;
+    color: #ff9999;
+    border: 1px solid #a94444;
+}

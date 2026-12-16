@@ -77,23 +77,45 @@
 
                 <!-- Favorite and Dislike Buttons -->
 
-                <div class="movie-detail-actions">
+<div class="movie-detail-actions">
 
-                    <a href="/movies/{{ movie.id }}/favorite/"
-                       class="nav-button">
-                        Add to Favorites
-                    </a>
+    <!-- Favorites -->
 
-                    <a href="/movies/{{ movie.id }}/dislike/"
-                       class="nav-button">
-                        Add to Dislikes
-                    </a>
+    {% if is_favorite %}
 
-                </div>
+        <span class="movie-status favorite-status">
+            ✓ Already in Favorites
+        </span>
 
-            </div>
+    {% else %}
 
-        </div>
+        <a href="/movies/{{ movie.id }}/favorite/"
+           class="nav-button">
+            Add to Favorites
+        </a>
+
+    {% endif %}
+
+
+    <!-- Dislikes -->
+
+    {% if is_disliked %}
+
+        <span class="movie-status dislike-status">
+            ✓ Already in Dislikes
+        </span>
+
+    {% else %}
+
+        <a href="/movies/{{ movie.id }}/dislike/"
+           class="nav-button">
+            Add to Dislikes
+        </a>
+
+    {% endif %}
+
+</div>
+
 
         <!-- Navigation -->
 
