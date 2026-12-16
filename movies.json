@@ -1,0 +1,782 @@
+[
+{
+  "model": "movies.movie",
+  "pk": 1,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_142532.png",
+    "title": "Interstellar",
+    "release_year": 2014,
+    "runtime": 169,
+    "genres": "Sci-Fi, Adventure",
+    "mpaa_rating": "PG-13",
+    "description": "A team of space explorers travel through a wormhole in an attempt to ensure the survival of humanity."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 2,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_153515.png",
+    "title": "Ghostbusters",
+    "release_year": 1984,
+    "runtime": 105,
+    "genres": "Comedy, Fantasy, Supernatural",
+    "mpaa_rating": "PG",
+    "description": "Three scientists start a ghost-catching business to save New York City from paranormal threats."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 3,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_154702.png",
+    "title": "The Goonies",
+    "release_year": 1985,
+    "runtime": 114,
+    "genres": "Adventure, Comedy, Family",
+    "mpaa_rating": "PG",
+    "description": "A group of kids follows a treasure map in search of pirate gold to save their neighborhood."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 4,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_153830.png",
+    "title": "Gremlins",
+    "release_year": 1984,
+    "runtime": 106,
+    "genres": "Comedy, Horror, Fantasy",
+    "mpaa_rating": "PG",
+    "description": "A young man receives a mysterious creature one Christmas, whose offspring wreak havoc on a small town."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 5,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_153921.png",
+    "title": "The Conjuring",
+    "release_year": 2013,
+    "runtime": 112,
+    "genres": "Horror, Mystery",
+    "mpaa_rating": "R",
+    "description": "Paranormal investigators help a family plagued by a dark supernatural force."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 6,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_154142.png",
+    "title": "Howl's Moving Castle",
+    "release_year": 2004,
+    "runtime": 119,
+    "genres": "Animation, Fantasy, Adventure",
+    "mpaa_rating": "PG",
+    "description": "A cursed young woman seeks help from a wizard who lives in a magical moving castle."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 7,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_154302.png",
+    "title": "Ghostbusters II",
+    "release_year": 1989,
+    "runtime": 108,
+    "genres": "Comedy, Fantasy, Supernatural",
+    "mpaa_rating": "PG",
+    "description": "The Ghostbusters reunite to stop a powerful evil threatening New York City."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 8,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_154447.png",
+    "title": "Beetlejuice",
+    "release_year": 1988,
+    "runtime": 92,
+    "genres": "Comedy, Fantasy",
+    "mpaa_rating": "PG",
+    "description": "A deceased couple enlists a mischievous spirit to haunt their former home."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 9,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_154905.png",
+    "title": "Monster House",
+    "release_year": 2006,
+    "runtime": 91,
+    "genres": "Animation, Comedy, Horror",
+    "mpaa_rating": "PG",
+    "description": "Three kids discover that a creepy neighborhood house is actually alive."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 10,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_155008.png",
+    "title": "Coraline",
+    "release_year": 2009,
+    "runtime": 100,
+    "genres": "Animation, Fantasy, Horror",
+    "mpaa_rating": "PG",
+    "description": "A girl finds a secret world that seems perfect until its dark secrets emerge."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 11,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_160021.png",
+    "title": "Princess Mononoke",
+    "release_year": 1997,
+    "runtime": 134,
+    "genres": "Animation, Fantasy, Adventure",
+    "mpaa_rating": "PG-13",
+    "description": "A warrior becomes involved in a conflict between humans and the spirits of the forest."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 12,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_160106.png",
+    "title": "Poltergeist",
+    "release_year": 1982,
+    "runtime": 114,
+    "genres": "Horror, Supernatural",
+    "mpaa_rating": "PG",
+    "description": "A suburban family is haunted by dangerous supernatural entities."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 13,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_160201.png",
+    "title": "Jurassic Park",
+    "release_year": 1993,
+    "runtime": 127,
+    "genres": "Adventure, Sci-Fi, Thriller",
+    "mpaa_rating": "PG-13",
+    "description": "Visitors to a dinosaur theme park fight for survival when the creatures escape."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 14,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_160255.png",
+    "title": "The Lost Boys",
+    "release_year": 1987,
+    "runtime": 97,
+    "genres": "Horror, Comedy",
+    "mpaa_rating": "R",
+    "description": "Two brothers discover their new town is home to a gang of vampires."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 15,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_160351.png",
+    "title": "Monster Squad",
+    "release_year": 1987,
+    "runtime": 82,
+    "genres": "Adventure, Comedy, Horror",
+    "mpaa_rating": "PG-13",
+    "description": "A group of kids battles classic movie monsters threatening their town."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 16,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_160524.png",
+    "title": "Labyrinth",
+    "release_year": 1986,
+    "runtime": 101,
+    "genres": "Fantasy, Adventure, Family",
+    "mpaa_rating": "PG",
+    "description": "A teenager journeys through a magical labyrinth to rescue a kidnapped child."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 17,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_160628.png",
+    "title": "Big Trouble in Little China",
+    "release_year": 1986,
+    "runtime": 99,
+    "genres": "Action, Adventure, Fantasy",
+    "mpaa_rating": "PG-13",
+    "description": "A truck driver becomes involved in an ancient supernatural battle in Chinatown."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 18,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_160711.png",
+    "title": "Ghostbusters: Afterlife",
+    "release_year": 2021,
+    "runtime": 124,
+    "genres": "Comedy, Fantasy, Adventure",
+    "mpaa_rating": "PG-13",
+    "description": "The grandchildren of a Ghostbuster uncover their family's connection to supernatural events."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 19,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_160750.png",
+    "title": "Ghostbusters: Frozen Empire",
+    "release_year": 2024,
+    "runtime": 115,
+    "genres": "Comedy, Fantasy, Adventure",
+    "mpaa_rating": "PG-13",
+    "description": "The Ghostbusters face an ancient threat capable of freezing the world."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 20,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_160935.png",
+    "title": "The Super Mario Bros. Movie",
+    "release_year": 2023,
+    "runtime": 92,
+    "genres": "Animation, Adventure, Comedy",
+    "mpaa_rating": "PG",
+    "description": "Two brothers are transported to a magical world and must stop an evil ruler."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 21,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_161033.png",
+    "title": "Beetlejuice Beetlejuice",
+    "release_year": 2024,
+    "runtime": 104,
+    "genres": "Comedy, Fantasy, Horror",
+    "mpaa_rating": "PG-13",
+    "description": "The mischievous ghost returns when a new generation encounters the supernatural."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 22,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_161121.png",
+    "title": "M3gan",
+    "release_year": 2023,
+    "runtime": 102,
+    "genres": "Horror, Sci-Fi",
+    "mpaa_rating": "PG-13",
+    "description": "An advanced AI doll develops dangerous protective instincts toward its owner."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 23,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_161236.png",
+    "title": "Fifty Shades of Grey",
+    "release_year": 2015,
+    "runtime": 125,
+    "genres": "Romance, Drama",
+    "mpaa_rating": "PG-13",
+    "description": "A college student begins a complicated relationship with a wealthy businessman who introduces her to a different lifestyle."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 24,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_161319.png",
+    "title": "The Notebook",
+    "release_year": 2004,
+    "runtime": 123,
+    "genres": "Romance, Drama",
+    "mpaa_rating": "PG-13",
+    "description": "A young couple's romance faces challenges from family expectations and life's circumstances."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 25,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_161405.png",
+    "title": "Magic Mike",
+    "release_year": 2012,
+    "runtime": 110,
+    "genres": "Drama, Comedy",
+    "mpaa_rating": "R",
+    "description": "An experienced performer mentors a younger colleague while navigating personal challenges."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 26,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_161448.png",
+    "title": "Dear John",
+    "release_year": 2010,
+    "runtime": 108,
+    "genres": "Romance, Drama",
+    "mpaa_rating": "PG-13",
+    "description": "A soldier and a college student maintain a long-distance relationship through letters."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 27,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_161536.png",
+    "title": "Mamma Mia!",
+    "release_year": 2008,
+    "runtime": 108,
+    "genres": "Musical, Romance, Comedy",
+    "mpaa_rating": "PG-13",
+    "description": "A young bride invites three men from her mother's past in hopes of discovering her father."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 28,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_161658.png",
+    "title": "Back to the Future",
+    "release_year": 1985,
+    "runtime": 116,
+    "genres": "Adventure, Comedy",
+    "mpaa_rating": "PG",
+    "description": "A teenager travels back in time and must ensure his parents fall in love."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 29,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_161732.png",
+    "title": "Jumanji (Original)",
+    "release_year": 1995,
+    "runtime": 104,
+    "genres": "Adventure, Fantasy, Family",
+    "mpaa_rating": "PG",
+    "description": "A magical board game brings jungle dangers into the real world."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 30,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_161851.png",
+    "title": "Indiana Jones and the Last Crusade",
+    "release_year": 1989,
+    "runtime": 127,
+    "genres": "Adventure, Action",
+    "mpaa_rating": "PG-13",
+    "description": "Indiana Jones searches for the Holy Grail alongside his father."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 31,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_161941.png",
+    "title": "E.T the exttra-Terrestrial",
+    "release_year": 1982,
+    "runtime": 115,
+    "genres": "Family, Sci-Fi",
+    "mpaa_rating": "PG",
+    "description": "A young boy befriends a stranded alien and helps him return home."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 32,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_162018.png",
+    "title": "The Iron Giant",
+    "release_year": 1999,
+    "runtime": 86,
+    "genres": "Animation, Family, Sci-Fi",
+    "mpaa_rating": "PG",
+    "description": "Description: A boy discovers a giant robot and forms an unlikely friendship."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 33,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_162058.png",
+    "title": "Shrek",
+    "release_year": 2001,
+    "runtime": 90,
+    "genres": "Animation, Comedy, Fantasy",
+    "mpaa_rating": "PG",
+    "description": "An ogre embarks on an adventure to rescue a princess."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 34,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_162206.png",
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "release_year": 2001,
+    "runtime": 152,
+    "genres": "Fantasy, Adventure",
+    "mpaa_rating": "PG",
+    "description": "A young wizard discovers his magical heritage and attends Hogwarts."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 35,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_162250.png",
+    "title": "The Lord of the Rings: Fellowship of the Ring",
+    "release_year": 2001,
+    "runtime": 178,
+    "genres": "Fantasy, Adventure",
+    "mpaa_rating": "PG-13",
+    "description": "A hobbit begins a dangerous quest to destroy a powerful ring."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 36,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_162357.png",
+    "title": "Scooby-Doo",
+    "release_year": 2002,
+    "runtime": 86,
+    "genres": "Comedy, Mystery, Family",
+    "mpaa_rating": "PG",
+    "description": "Scooby and the gang reunite to investigate supernatural events on a spooky island."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 37,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_162442.png",
+    "title": "A Quiet Place",
+    "release_year": 2018,
+    "runtime": 90,
+    "genres": "Horror, Sci-Fi",
+    "mpaa_rating": "PG-13",
+    "description": "A family struggles to survive in a world where sound attracts deadly creatures."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 38,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_162527.png",
+    "title": "It",
+    "release_year": 2017,
+    "runtime": 135,
+    "genres": "Horror",
+    "mpaa_rating": "R",
+    "description": "A group of friends confronts an evil entity that appears as a terrifying clown."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 39,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_162615.png",
+    "title": "Knives Out",
+    "release_year": 2019,
+    "runtime": 130,
+    "genres": "Mystery, Comedy",
+    "mpaa_rating": "PG-13",
+    "description": "A detective investigates the suspicious death of a wealthy novelist."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 40,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_162702.png",
+    "title": "Free Guy",
+    "release_year": 2021,
+    "runtime": 115,
+    "genres": "Comedy, Action, Sci-Fi",
+    "mpaa_rating": "PG-13",
+    "description": "A bank teller discovers he is a character inside a video game."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 41,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_162743.png",
+    "title": "Encanto",
+    "release_year": 2021,
+    "runtime": 102,
+    "genres": "Animation, Family, Fantasy",
+    "mpaa_rating": "PG",
+    "description": "A young girl seeks to save her family's magical gifts."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 42,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_162858.png",
+    "title": "Top Gun: Maverick",
+    "release_year": 2022,
+    "runtime": 130,
+    "genres": "Action, Drama",
+    "mpaa_rating": "PG-13",
+    "description": "Maverick trains a new generation of pilots for a dangerous mission."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 43,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_170100.png",
+    "title": "The Dark Knight",
+    "release_year": 2008,
+    "runtime": 152,
+    "genres": "Action, Crime, Superhero, Thriller",
+    "mpaa_rating": "PG-13",
+    "description": "Batman faces his greatest challenge when the Joker unleashes chaos across Gotham City, forcing him to confront difficult choices while fighting to protect the city and its people."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 44,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_170312.png",
+    "title": "Spider-Man: Into the Spider-Verse",
+    "release_year": 2018,
+    "runtime": 117,
+    "genres": "Animation, Action, Adventure, Superhero",
+    "mpaa_rating": "PG",
+    "description": "Teenager Miles Morales discovers his newfound Spider-Man abilities and joins forces with Spider-People from alternate dimensions to stop a powerful villain from threatening their worlds."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 45,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_170445.png",
+    "title": "The Matrix",
+    "release_year": 1999,
+    "runtime": 136,
+    "genres": "Sci-Fi, Action, Thriller",
+    "mpaa_rating": "R",
+    "description": "A computer hacker named Neo discovers that the world he knows is actually a simulated reality controlled by powerful machines. Joining a group of rebels, he fights to uncover the truth and free humanity from the Matrix."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 46,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_170641.png",
+    "title": "Inception",
+    "release_year": 2010,
+    "runtime": 148,
+    "genres": "Sci-Fi, Action, Thriller, Crime",
+    "mpaa_rating": "PG-13",
+    "description": "Dom Cobb specializes in stealing secrets from people's dreams, but his next assignment requires him to plant an idea instead. As his team ventures deeper into the subconscious, the line between dreams and reality becomes increasingly dangerous."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 47,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_170809.png",
+    "title": "The Martian",
+    "release_year": 2015,
+    "runtime": 144,
+    "genres": "Sci-Fi, Adventure, Drama, Comedy",
+    "mpaa_rating": "PG-13",
+    "description": "After being stranded on Mars, astronaut Mark Watney must use his intelligence and resourcefulness to survive while NASA works to bring him home."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 48,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_170943.png",
+    "title": "Toy Story",
+    "release_year": 1995,
+    "runtime": 81,
+    "genres": "Animation, Comedy, Adventure, Family",
+    "mpaa_rating": "G",
+    "description": "When a new space ranger toy named Buzz Lightyear threatens Woody's position as Andy's favorite toy, the two become unlikely rivals. After getting separated from Andy, they must work together to find their way home."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 49,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_171122.png",
+    "title": "Finding Nemo",
+    "release_year": 2003,
+    "runtime": 100,
+    "genres": "Animation, Adventure, Comedy, Family",
+    "mpaa_rating": "G",
+    "description": "When a young clownfish named Nemo is captured by divers, his overprotective father Marlin sets out across the ocean to rescue him. Alongside a forgetful fish named Dory, Marlin encounters unforgettable characters and unexpected dangers on his journey."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 50,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_171257.png",
+    "title": "The Lion King",
+    "release_year": 1994,
+    "runtime": 88,
+    "genres": "Animation, Adventure, Drama, Musical, Family",
+    "mpaa_rating": "G",
+    "description": "After the death of his father, a young lion named Simba flees his kingdom and begins a new life with unlikely friends. As he grows older, Simba must confront his past and embrace his destiny as the rightful king."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 51,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_171548.png",
+    "title": "The Princess Bride",
+    "release_year": 1987,
+    "runtime": 98,
+    "genres": "Fantasy, Adventure, Romance, Comedy, Family",
+    "mpaa_rating": "PG",
+    "description": "When a young woman named Buttercup is forced to marry a powerful prince, her true love Westley sets out to rescue her. Along the way, they encounter sword fights, dangerous enemies, and unforgettable adventures in a story of love and friendship."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 52,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_171745.png",
+    "title": "Crazy Rich Asians",
+    "release_year": 2018,
+    "runtime": 120,
+    "genres": "Romance, Comedy, Drama",
+    "mpaa_rating": "PG-13",
+    "description": "When Rachel Chu travels to Singapore to meet her boyfriend's family, she discovers they are among the wealthiest families in Asia. Facing extravagant lifestyles and a disapproving mother, Rachel must navigate love, family expectations, and cultural differences."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 53,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_171904.png",
+    "title": "10 Things I Hate About You",
+    "release_year": 1999,
+    "runtime": 97,
+    "genres": "Romance, Comedy, Drama",
+    "mpaa_rating": "PG-13",
+    "description": "When Cameron discovers he cannot date Bianca until her independent older sister Kat gets a boyfriend, he arranges for the rebellious Patrick to win Kat's heart. What begins as a scheme soon turns into an unexpected romance filled with humor and teenage drama."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 54,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_172144.png",
+    "title": "Home Alone",
+    "release_year": 1990,
+    "runtime": 103,
+    "genres": "Comedy, Family",
+    "mpaa_rating": "PG",
+    "description": "When eight-year-old Kevin McCallister is accidentally left home alone during Christmas vacation, he enjoys his newfound freedom until two burglars target his house. Using clever tricks and hilarious traps, Kevin must protect his home while his family struggles to return."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 55,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_172338.png",
+    "title": "The Shawshank Redemption",
+    "release_year": 1994,
+    "runtime": 142,
+    "genres": "Drama, Crime",
+    "mpaa_rating": "R",
+    "description": "After being wrongfully convicted of murder, banker Andy Dufresne forms an unlikely friendship with fellow inmate Red while serving a life sentence in Shawshank Prison. Despite the harsh realities of prison life, Andy never loses hope for freedom."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 56,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_172454.png",
+    "title": "Remember the Titans",
+    "release_year": 2000,
+    "runtime": 113,
+    "genres": "Sports, Drama, Biography, History",
+    "mpaa_rating": "PG",
+    "description": "In 1971 Virginia, Coach Herman Boone takes over a newly integrated high school football team struggling with racial tensions. Through teamwork and determination, the players learn to overcome their differences and unite both on and off the field."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 57,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_172707.png",
+    "title": "Scream",
+    "release_year": 1996,
+    "runtime": 111,
+    "genres": "Horror, Mystery, Thriller",
+    "mpaa_rating": "R",
+    "description": "When a mysterious masked killer begins terrorizing the town of Woodsboro, teenager Sidney Prescott and her friends become the next targets. As the attacks continue, Sidney must uncover the killer's identity before it's too late."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 58,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_172911.png",
+    "title": "A Nightmare on Elm Street",
+    "release_year": 1984,
+    "runtime": 91,
+    "genres": "Horror, Thriller, Mystery",
+    "mpaa_rating": "R",
+    "description": "When teenagers in a quiet neighborhood begin experiencing terrifying dreams, they discover that a mysterious killer named Freddy Krueger is hunting them in their sleep. Nancy Thompson must find a way to stop him before her nightmares become reality."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 59,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_173101.png",
+    "title": "The Good, the Bad and The Ugly",
+    "release_year": 1966,
+    "runtime": 178,
+    "genres": "Western, Adventure, Action, Drama",
+    "mpaa_rating": "R",
+    "description": "During the American Civil War, three rival gunslingers race across the West in search of a fortune in buried gold. Shifting alliances and betrayals lead them toward a final showdown."
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 60,
+  "fields": {
+    "cover": "covers/Screenshot_2026-12-16_173319.png",
+    "title": "Hidden Figures",
+    "release_year": 2016,
+    "runtime": 127,
+    "genres": "Biography, Drama, History",
+    "mpaa_rating": "PG",
+    "description": "Three brilliant African American women working at NASA overcome racial and gender discrimination while using their mathematical talents to help launch astronaut John Glenn into orbit. Their determination and groundbreaking contributions help shape America's space program."
+  }
+}
+]
