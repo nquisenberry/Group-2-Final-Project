@@ -1,7 +1,9 @@
+{% load static %}
 <!DOCTYPE html>
 <html>
 <head>
     <title>CineMatch Login</title>
+    <link rel="stylesheet" href="{% static 'movies/styles.css' %}"> 
 </head>
 <body>
 
@@ -11,7 +13,7 @@
         <p>{{ message }}</p>
     {% endif %}
 
-    <form method="post">
+    <form method="post" class="login-form">
         {% csrf_token %}
 
         <p>
@@ -29,6 +31,14 @@
         </button>
 
     </form>
+
+    <div class="login-links">
+    <p>Don't have an account?</p>
+
+    <a href="/register/" class="nav-button">Create Account</a>
+
+    <a href="/" class="nav-button">Back to Home</a>
+</div>
 
 </body>
 </html>
