@@ -77,45 +77,70 @@
 
                 <!-- Favorite and Dislike Buttons -->
 
-<div class="movie-detail-actions">
+                <div class="movie-detail-actions">
 
-    <!-- Favorites -->
+                    <!-- Favorites -->
 
-    {% if is_favorite %}
+                    {% if is_favorite %}
 
-        <span class="movie-status favorite-status">
-            ✓ Already in Favorites
-        </span>
+                        <span class="movie-status favorite-status">
+                            ✓ Already in Favorites
+                        </span>
 
-    {% else %}
+                        <form method="POST"
+                              action="{% url 'remove_favorite' movie.id %}">
 
-        <a href="/movies/{{ movie.id }}/favorite/"
-           class="nav-button">
-            Add to Favorites
-        </a>
+                            {% csrf_token %}
 
-    {% endif %}
+                            <button type="submit" class="nav-button">
+                                Remove from Favorites
+                            </button>
+
+                        </form>
+
+                    {% else %}
+
+                        <a href="/movies/{{ movie.id }}/favorite/"
+                           class="nav-button">
+                            Add to Favorites
+                        </a>
+
+                    {% endif %}
 
 
-    <!-- Dislikes -->
+                    <!-- Dislikes -->
 
-    {% if is_disliked %}
+                    {% if is_disliked %}
 
-        <span class="movie-status dislike-status">
-            ✓ Already in Dislikes
-        </span>
+                        <span class="movie-status dislike-status">
+                            ✓ Already in Dislikes
+                        </span>
 
-    {% else %}
+                        <form method="POST"
+                              action="{% url 'remove_dislike' movie.id %}">
 
-        <a href="/movies/{{ movie.id }}/dislike/"
-           class="nav-button">
-            Add to Dislikes
-        </a>
+                            {% csrf_token %}
 
-    {% endif %}
+                            <button type="submit" class="nav-button">
+                                Remove from Dislikes
+                            </button>
 
-</div>
+                        </form>
 
+                    {% else %}
+
+                        <a href="/movies/{{ movie.id }}/dislike/"
+                           class="nav-button">
+                            Add to Dislikes
+                        </a>
+
+                    {% endif %}
+
+                </div>
+
+            </div>
+
+        </div>
 
         <!-- Navigation -->
 

@@ -63,4 +63,15 @@ urlpatterns = [
     views.recommendations,
     name="recommendations"
     ),
+
+    path(
+    'movies/<int:movie_id>/remove-favorite/',
+    views.remove_favorite,
+    name='remove_favorite'),
+
+path(
+    'movies/<int:movie_id>/remove-dislike/',
+    views.remove_dislike,
+    name='remove_dislike'),
 ]
+

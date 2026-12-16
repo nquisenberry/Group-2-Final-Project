@@ -1,4 +1,4 @@
-from django.shortcuts import render, redirect
+from django.shortcuts import render, redirect, get_object_or_404
 from django.contrib.auth.models import User
 from .forms import UserRegistrationForm
 from .models import UserProfile, Movie
@@ -6,6 +6,7 @@ from django.contrib.auth import authenticate, login, logout
 from collections import defaultdict
 from datetime import date
 from django.contrib.auth.decorators import login_required
+from django.views.decorators.http import require_POST
 
 def register(request):
 
@@ -268,6 +269,10 @@ def add_dislike(request, movie_id):
 
     profile = request.user.userprofile
 
+    # Remove from favorites if already favorited
+    profile.favorite_movies.remove(movie)
+
+    # Add to dislikes
     profile.disliked_movies.add(movie)
 
     return redirect(
@@ -280,3 +285,41 @@ def user_logout(request):
     logout(request)
 
     return redirect("home")
+
+
+# Remove Movie from Favorites
+
+@login_required
+@require_POST
+def remove_favorite(request, movie_id):
+
+    movie = get_object_or_404(Movie, id=movie_id)
+
+    profile = request.user.userprofile
+
+    # Remove movie from favorites
+    profile.favorite_movies.remove(movie)
+
+    return redirect(
+        "movie_detail",
+        movie_id=movie.id
+    )
+
+
+# Remove Movie from Dislikes
+
+@login_required
+@require_POST
+def remove_dislike(request, movie_id):
+
+    movie = get_object_or_404(Movie, id=movie_id)
+
+    profile = request.user.userprofile
+
+    # Remove movie from dislikes
+    profile.disliked_movies.remove(movie)
+
+    return redirect(
+        "movie_detail",
+        movie_id=movie.id
+    )

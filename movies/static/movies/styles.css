@@ -473,3 +473,15 @@ a:hover {
     color: #ff9999;
     border: 1px solid #a94444;
 }
+
+/* Remove Favorite and Dislike Buttons */
+
+.movie-detail-actions form {
+    margin: 0;
+}
+
+.movie-detail-actions button.nav-button {
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
