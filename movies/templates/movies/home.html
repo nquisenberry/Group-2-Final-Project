@@ -7,7 +7,15 @@
     <link rel="stylesheet" href="{% static 'movies/styles.css' %}">
 </head>
 <body>
-    
+
+    <header class="banner">
+        <img
+            src="{% static 'movies/images/cinematchbanner.jpeg' %}"
+            alt="CineMatch movie banner"
+            class="banner-img"
+        >
+    </header>
+
     <h1>Welcome to CineMatch</h1>
 
     <p>
@@ -21,35 +29,35 @@
         </p>
 
         <p>
-            <a href="/movies/">Browse Movies</a>
+            <a href="/movies/" class="nav-button">Browse Movies</a>
         </p>
 
         <p>
-            <a href="/profile/">My Profile</a>
+            <a href="/profile/" class="nav-button">My Profile</a>
         </p>
 
         <p>
-            <a href="/recommendations/">
+            <a href="/recommendations/" class="nav-button">
                 Get Recommendations
             </a>
         </p>
 
         <p>
-            <a href="/logout/">Logout</a>
+            <a href="/logout/" class="nav-button">Logout</a>
         </p>
 
     {% else %}
 
         <p>
-            <a href="/movies/">Browse Movies</a>
+            <a href="/movies/" class="nav-button">Browse Movies</a>
         </p>
 
         <p>
-            <a href="/login/">Login</a>
+            <a href="/login/" class="nav-button">Login</a>
         </p>
 
         <p>
-            <a href="/register/">
+            <a href="/register/" class="nav-button">
                 Create Account
             </a>
         </p>
