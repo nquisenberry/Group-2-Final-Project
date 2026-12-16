@@ -2,33 +2,56 @@
 <html>
 <head>
     <title>CineMatch</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="index" herf="index.html">
 </head>
 <body>
 
-<h1>Welcome to CineMatch</h1>
+    <h1>Welcome to CineMatch</h1>
 
-<p>Logged in as: {{ user.username }}</p>
+    <p>
+        Find movie recommendations tailored to your interests.
+    </p>
 
-<p>Find movie recommendations tailored to your interests.</p>
+    {% if user.is_authenticated %}
 
-<p>
-    <a href="/movies/">Browse Movies</a>
-</p>
+        <p>
+            Welcome back, {{ user.username }}!
+        </p>
 
-<p>
-    <a href="/logout/">Logout</a>
-</p>
+        <p>
+            <a href="/movies/">Browse Movies</a>
+        </p>
 
-<p>
-    <a href="/profile/">My Profile</a>
-</p>
+        <p>
+            <a href="/profile/">My Profile</a>
+        </p>
 
-{% if user.is_staff %}
-    <p><a href="/admin/">Admin Dashboard</a></p>
-{% endif %}
+        <p>
+            <a href="/recommendations/">
+                Get Recommendations
+            </a>
+        </p>
 
-<p><a href="/login/">Login</a></p>
+        <p>
+            <a href="/logout/">Logout</a>
+        </p>
 
-<p><a href="/register/">Create Account</a></p>
+    {% else %}
+
+        <p>
+            <a href="/movies/">Browse Movies</a>
+        </p>
+
+        <p>
+            <a href="/login/">Login</a>
+        </p>
+
+        <p>
+            <a href="/register/">
+                Create Account
+            </a>
+        </p>
+
+    {% endif %}
+
+</body>
+</html>
