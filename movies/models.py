@@ -10,7 +10,11 @@ RATING_CHOICES = [
 ]
 
 class Movie(models.Model):
-    cover = models.ImageField()
+    cover = models.ImageField(
+    upload_to='covers/',
+    blank=True,
+    null=True
+    )
     title = models.CharField(max_length=100)
     release_year = models.IntegerField()
     runtime = models.IntegerField()
