@@ -100,12 +100,18 @@
 
                     {% else %}
 
-                        <a href="/movies/{{ movie.id }}/favorite/"
-                           class="nav-button">
-                            Add to Favorites
-                        </a>
+    <form method="POST"
+          action="/movies/{{ movie.id }}/favorite/">
 
-                    {% endif %}
+        {% csrf_token %}
+
+        <button type="submit" class="nav-button">
+            Add to Favorites
+        </button>
+
+    </form>
+
+{% endif %}
 
 
                     <!-- Dislikes -->
@@ -129,10 +135,16 @@
 
                     {% else %}
 
-                        <a href="/movies/{{ movie.id }}/dislike/"
-                           class="nav-button">
-                            Add to Dislikes
-                        </a>
+                        <form method="POST"
+                              action="/movies/{{ movie.id }}/dislike/">
+
+                            {% csrf_token %}
+
+                            <button type="submit" class="nav-button">
+                                Add to Dislikes
+                            </button>
+
+                        </form>
 
                     {% endif %}
 

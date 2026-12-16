@@ -115,9 +115,10 @@ def movie_detail(request, movie_id):
     )
 
 @login_required
+@require_POST
 def add_favorite(request, movie_id):
 
-    movie = Movie.objects.get(id=movie_id)
+    movie = get_object_or_404(Movie, id=movie_id)
 
     profile = request.user.userprofile
 
@@ -126,6 +127,25 @@ def add_favorite(request, movie_id):
 
     # Add to favorites
     profile.favorite_movies.add(movie)
+
+    return redirect(
+        "movie_detail",
+        movie_id=movie.id
+    )
+
+@login_required
+@require_POST
+def add_dislike(request, movie_id):
+
+    movie = get_object_or_404(Movie, id=movie_id)
+
+    profile = request.user.userprofile
+
+    # Remove from favorites if already favorited
+    profile.favorite_movies.remove(movie)
+
+    # Add to dislikes
+    profile.disliked_movies.add(movie)
 
     return redirect(
         "movie_detail",
@@ -262,23 +282,6 @@ def recommendations(request):
     }
 )
 
-@login_required
-def add_dislike(request, movie_id):
-
-    movie = Movie.objects.get(id=movie_id)
-
-    profile = request.user.userprofile
-
-    # Remove from favorites if already favorited
-    profile.favorite_movies.remove(movie)
-
-    # Add to dislikes
-    profile.disliked_movies.add(movie)
-
-    return redirect(
-        "movie_detail",
-        movie_id=movie.id
-    )
 
 def user_logout(request):
 
