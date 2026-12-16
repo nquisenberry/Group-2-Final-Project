@@ -16,53 +16,37 @@
         >
     </header>
 
-    <h1>Welcome to CineMatch</h1>
+    <h1>Welcome to CineMatch!</h1>
 
     <p>
         Find movie recommendations tailored to your interests.
     </p>
 
-    {% if user.is_authenticated %}
+{% if user.is_authenticated %}
 
-        <p>
-            Welcome back, {{ user.username }}!
-        </p>
+    <p>Welcome back, {{ user.username }}!</p>
 
-        <p>
-            <a href="/movies/" class="nav-button">Browse Movies</a>
-        </p>
+    <nav class="home-nav">
+        <a href="/movies/" class="nav-button">Browse Movies</a>
 
-        <p>
-            <a href="/profile/" class="nav-button">My Profile</a>
-        </p>
+        <a href="/profile/" class="nav-button">My Profile</a>
 
-        <p>
-            <a href="/recommendations/" class="nav-button">
-                Get Recommendations
-            </a>
-        </p>
+        <a href="/recommendations/" class="nav-button">Get Recommendations</a>
 
-        <p>
-            <a href="/logout/" class="nav-button">Logout</a>
-        </p>
+        <a href="/logout/" class="nav-button">Logout</a>
+    </nav>
 
-    {% else %}
+{% else %}
 
-        <p>
-            <a href="/movies/" class="nav-button">Browse Movies</a>
-        </p>
+    <nav class="home-nav">
+        <a href="/movies/" class="nav-button">Browse Movies</a>
 
-        <p>
-            <a href="/login/" class="nav-button">Login</a>
-        </p>
+        <a href="/login/" class="nav-button">Login</a>
 
-        <p>
-            <a href="/register/" class="nav-button">
-                Create Account
-            </a>
-        </p>
+        <a href="/register/" class="nav-button">Create Account</a>
+    </nav>
 
-    {% endif %}
+{% endif %}
 
 </body>
 </html>
