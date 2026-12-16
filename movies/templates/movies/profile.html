@@ -1,49 +1,84 @@
+{% load static %}
+
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My Profile</title>
+    <title>My Profile - CineMatch</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'movies/styles.css' %}">
 </head>
+
 <body>
 
-    <h1>{{ user.username }}'s Profile</h1>
+    <main class="profile-page">
 
-    <h2>Favorite Movies</h2>
+        <h1>{{ user.username }}'s Profile</h1>
 
-    <ul>
-        {% for movie in profile.favorite_movies.all %}
+        <p>Your personal CineMatch movie preferences</p>
 
-            <li>{{ movie.title }}</li>
+        <div class="profile-container">
 
-        {% empty %}
+            <!-- Favorite Movies -->
 
-            <li>No favorite movies yet.</li>
+            <section class="profile-card">
 
-        {% endfor %}
-    </ul>
+                <h2>Favorite Movies</h2>
 
-    <h2>Disliked Movies</h2>
+                <ul class="profile-movie-list">
 
-    <ul>
-        {% for movie in profile.disliked_movies.all %}
+                    {% for movie in profile.favorite_movies.all %}
 
-            <li>{{ movie.title }}</li>
+                        <li>{{ movie.title }}</li>
 
-        {% empty %}
+                    {% empty %}
 
-            <li>No disliked movies yet.</li>
+                        <li>No favorite movies yet.</li>
 
-        {% endfor %}
-    </ul>
+                    {% endfor %}
 
-    <p>
-    <a href="/recommendations/">
-        Get Movie Recommendations
-    </a>
-    </p>
+                </ul>
 
-    <p>
-        <a href="/">Home</a>
-    </p>
+            </section>
+
+            <!-- Disliked Movies -->
+
+            <section class="profile-card">
+
+                <h2>Disliked Movies</h2>
+
+                <ul class="profile-movie-list">
+
+                    {% for movie in profile.disliked_movies.all %}
+
+                        <li>{{ movie.title }}</li>
+
+                    {% empty %}
+
+                        <li>No disliked movies yet.</li>
+
+                    {% endfor %}
+
+                </ul>
+
+            </section>
+
+        </div>
+
+        <!-- Profile Navigation -->
+
+        <nav class="profile-navigation">
+
+            <a href="/recommendations/" class="nav-button">
+                Get Movie Recommendations
+            </a>
+
+            <a href="/" class="nav-button">
+                Back to Home
+            </a>
+
+        </nav>
+
+    </main>
 
 </body>
 </html>
