@@ -281,3 +281,169 @@ a:hover {
         padding: 15px;
     }
 }
+
+/* ============================= */
+/* CineMatch Recommendations     */
+/* ============================= */
+
+.recommendations-page {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Page Description */
+
+.recommendations-description {
+    color: #cccccc;
+    font-size: 18px;
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+
+/* Recommendation Navigation */
+
+.recommendations-navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+/* Empty Recommendation Message */
+
+.no-recommendations {
+    color: #cccccc;
+    font-size: 18px;
+    background-color: #292929;
+    padding: 25px;
+    border-radius: 12px;
+    grid-column: 1 / -1;
+}
+
+/* ============================= */
+/* CineMatch Movie Details Page  */
+/* ============================= */
+
+.movie-detail-page {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Main Movie Container */
+
+.movie-detail-container {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 40px;
+    background-color: #292929;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Movie Poster */
+
+.movie-detail-poster img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.movie-detail-poster .movie-poster-placeholder {
+    height: 450px;
+}
+
+/* Movie Information */
+
+.movie-detail-info {
+    text-align: left;
+    min-width: 0;
+}
+
+.movie-detail-info h1 {
+    color: #d4af37;
+    font-size: 36px;
+    margin-top: 0;
+    text-align: left;
+}
+
+/* Movie Details */
+
+.movie-information {
+    margin-top: 25px;
+}
+
+.movie-information p {
+    color: #eeeeee;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.movie-information strong {
+    color: #d4af37;
+}
+
+/* Movie Description */
+
+.movie-description {
+    margin-top: 30px;
+}
+
+.movie-description h2 {
+    color: #d4af37;
+    font-size: 24px;
+}
+
+.movie-description p {
+    color: #dddddd;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* Favorite and Dislike Buttons */
+
+.movie-detail-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+/* Page Navigation */
+
+.movie-detail-navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 35px;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 800px) {
+
+    .movie-detail-container {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .movie-detail-poster {
+        max-width: 350px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .movie-detail-info h1 {
+        text-align: center;
+    }
+
+    .movie-detail-actions {
+        justify-content: center;
+    }
+}

@@ -1,39 +1,115 @@
+{% load static %}
+
 <!DOCTYPE html>
 <html>
 <head>
-    <title>{{ movie.title }}</title>
+    <title>{{ movie.title }} - CineMatch</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'movies/styles.css' %}">
 </head>
+
 <body>
 
-    <h1>{{ movie.title }}</h1>
+    <main class="movie-detail-page">
 
-    <p><strong>Release Year:</strong> {{ movie.release_year }}</p>
+        <div class="movie-detail-container">
 
-    <p><strong>Runtime:</strong> {{ movie.runtime }} minutes</p>
+            <!-- Movie Poster -->
 
-    <p><strong>Genres:</strong> {{ movie.genres }}</p>
+            <div class="movie-detail-poster">
 
-    <p><strong>MPAA Rating:</strong> {{ movie.mpaa_rating }}</p>
+                {% if movie.cover %}
 
-    <p><strong>Description:</strong></p>
+                    <img
+                        src="{{ movie.cover.url }}"
+                        alt="{{ movie.title }} poster"
+                    >
 
-    <p>{{ movie.description }}</p>
+                {% else %}
 
-    <p>
-    <a href="/movies/{{ movie.id }}/favorite/">
-        Add to Favorites
-    </a>
-    </p>
+                    <div class="movie-poster-placeholder">
+                        <p>Poster Coming Soon</p>
+                    </div>
 
-    <p>
-    <a href="/movies/{{ movie.id }}/dislike/">
-        Add to Dislikes
-    </a>
-    </p>
+                {% endif %}
 
-    <p>
-        <a href="/movies/">Back to Movie List</a>
-    </p>
+            </div>
+
+            <!-- Movie Information -->
+
+            <div class="movie-detail-info">
+
+                <h1>{{ movie.title }}</h1>
+
+                <div class="movie-information">
+
+                    <p>
+                        <strong>Release Year:</strong>
+                        {{ movie.release_year }}
+                    </p>
+
+                    <p>
+                        <strong>Runtime:</strong>
+                        {{ movie.runtime }} minutes
+                    </p>
+
+                    <p>
+                        <strong>Genres:</strong>
+                        {{ movie.genres }}
+                    </p>
+
+                    <p>
+                        <strong>MPAA Rating:</strong>
+                        {{ movie.mpaa_rating }}
+                    </p>
+
+                </div>
+
+                <!-- Movie Description -->
+
+                <div class="movie-description">
+
+                    <h2>Description</h2>
+
+                    <p>{{ movie.description }}</p>
+
+                </div>
+
+                <!-- Favorite and Dislike Buttons -->
+
+                <div class="movie-detail-actions">
+
+                    <a href="/movies/{{ movie.id }}/favorite/"
+                       class="nav-button">
+                        Add to Favorites
+                    </a>
+
+                    <a href="/movies/{{ movie.id }}/dislike/"
+                       class="nav-button">
+                        Add to Dislikes
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Navigation -->
+
+        <nav class="movie-detail-navigation">
+
+            <a href="/movies/" class="nav-button">
+                Back to Movie List
+            </a>
+
+            <a href="/" class="nav-button">
+                Back to Home
+            </a>
+
+        </nav>
+
+    </main>
 
 </body>
 </html>

@@ -1,41 +1,78 @@
+{% load static %}
+
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Your Recommendations</title>
+    <title>Your Recommendations - CineMatch</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'movies/styles.css' %}">
 </head>
+
 <body>
 
-    <h1>Your Recommended Movies</h1>
+    <main class="recommendations-page">
 
-    <p>
-        Based on your preferences, CineMatch recommends the following movies:
-    </p>
+        <h1>Your Recommended Movies</h1>
 
-    <ul>
+        <p class="recommendations-description">
+            Based on your preferences, CineMatch recommends
+            the following movies:
+        </p>
 
-    {% for movie, score in recommendations %}
+        <div class="movie-grid">
 
-        <li>
-            <a href="/movies/{{ movie.id }}/">
-                {{ movie.title }}
+            {% for movie, score in recommendations %}
+
+                <div class="movie-card">
+
+                    {% if movie.cover %}
+
+                        <img
+                            src="{{ movie.cover.url }}"
+                            alt="{{ movie.title }} poster"
+                            class="movie-poster"
+                        >
+
+                    {% else %}
+
+                        <div class="movie-poster-placeholder">
+                            <p>Poster Coming Soon</p>
+                        </div>
+
+                    {% endif %}
+
+                    <h2>{{ movie.title }}</h2>
+
+                    <a href="/movies/{{ movie.id }}/"
+                       class="nav-button">
+                        View Details
+                    </a>
+
+                </div>
+
+            {% empty %}
+
+                <p class="no-recommendations">
+                    No recommendations available.
+                </p>
+
+            {% endfor %}
+
+        </div>
+
+        <nav class="recommendations-navigation">
+
+            <a href="/profile/" class="nav-button">
+                Back to Profile
             </a>
-        </li>
 
-    {% empty %}
+            <a href="/" class="nav-button">
+                Back to Home
+            </a>
 
-        <li>
-            No recommendations available.
-        </li>
+        </nav>
 
-    {% endfor %}
-
-    </ul>
-
-    <p>
-        <a href="/profile/">
-            Back to Profile
-        </a>
-    </p>
+    </main>
 
 </body>
 </html>
