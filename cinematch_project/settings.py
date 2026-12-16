@@ -133,3 +133,8 @@ MAILERS = {
 }
 
 LOGIN_URL = '/login/'
+
+# Media files (uploaded movie posters)
+
+MEDIA_URL = '/media/'
+MEDIA_ROOT = BASE_DIR / 'media'

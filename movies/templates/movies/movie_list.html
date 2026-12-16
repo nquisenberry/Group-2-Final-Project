@@ -16,15 +16,27 @@
 
     {% for movie in movies %}
 
-        <div class="movie-card">
+    <div class="movie-card">
 
-            <h2>{{ movie.title }}</h2>
-
-            <a href="/movies/{{ movie.id }}/" class="nav-button">
-                View Details
-            </a>
-
+    {% if movie.cover %}
+        <img
+            src="{{ movie.cover.url }}"
+            alt="{{ movie.title }} poster"
+            class="movie-poster"
+        >
+    {% else %}
+        <div class="movie-poster-placeholder">
+            <p>Poster Coming Soon</p>
         </div>
+    {% endif %}
+
+    <h2>{{ movie.title }}</h2>
+
+    <a href="/movies/{{ movie.id }}/" class="nav-button">
+        View Details
+    </a>
+
+</div>   
 
     {% empty %}
         <p>No movies available yet.</p>
