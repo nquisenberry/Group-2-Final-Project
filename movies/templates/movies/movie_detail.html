@@ -67,17 +67,26 @@
 
                 <!-- Movie Description -->
 
-                <div class="movie-description">
+<div class="movie-description">
+    <h2>Description</h2>
+    <p>{{ movie.description }}</p>
+</div>
 
-                    <h2>Description</h2>
-
-                    <p>{{ movie.description }}</p>
-
-                </div>
-
-                <!-- Favorite and Dislike Buttons -->
+<!-- Favorite and Dislike Buttons -->
 
                 <div class="movie-detail-actions">
+                    <!-- Where to Watch -->
+
+                    {% if movie.id == 61 %}
+                        <a
+                            href="https://www.justwatch.com/us/movie/how-to-train-your-dragon"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="nav-button"
+                        >
+                            Where to Watch ↗
+                        </a>
+                    {% endif %}
 
                     <!-- Favorites -->
 
