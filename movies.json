@@ -778,5 +778,18 @@
     "mpaa_rating": "PG",
     "description": "Three brilliant African American women working at NASA overcome racial and gender discrimination while using their mathematical talents to help launch astronaut John Glenn into orbit. Their determination and groundbreaking contributions help shape America's space program."
   }
+},
+{
+  "model": "movies.movie",
+  "pk": 61,
+  "fields": {
+    "cover": "covers/HTTYD_cover.jpeg",
+    "title": "How to Train Your Dragon",
+    "release_year": 2010,
+    "runtime": 98,
+    "genres": "Animation, Adventure, Fantasy",
+    "mpaa_rating": "PG",
+    "description": "A young Viking named Hiccup befriends a dragon named Toothless, challenging his village's beliefs about dragons and discovering that friendship can change their worlds."
+  }
 }
 ]
