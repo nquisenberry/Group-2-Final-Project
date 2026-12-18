@@ -196,7 +196,7 @@ def recommendations(request):
 
             genre = genre.strip()
 
-            genre_scores[genre] += 1
+            genre_scores[genre] += 2
 
             if genre_scores[genre] > 10:
                 genre_scores[genre] = 10
@@ -265,7 +265,8 @@ def recommendations(request):
 
             score += genre_scores.get(genre, 0)
 
-        recommendations.append((movie, score))
+        if score > 0:
+            recommendations.append((movie, score))
 
     recommendations.sort(
         key=lambda item: item[1],
