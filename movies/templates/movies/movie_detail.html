@@ -75,11 +75,12 @@
 <!-- Favorite and Dislike Buttons -->
 
                 <div class="movie-detail-actions">
+                    
                     <!-- Where to Watch -->
 
-                    {% if movie.id == 61 %}
+                    {% if movie.justwatch_url %}
                         <a
-                            href="https://www.justwatch.com/us/movie/how-to-train-your-dragon"
+                            href="{{ movie.justwatch_url }}"
                             target="_blank"
                             rel="noopener noreferrer"
                             class="nav-button"

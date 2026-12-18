@@ -24,6 +24,11 @@ class Movie(models.Model):
     )
     description = models.TextField()
 
+    justwatch_url = models.URLField(
+    max_length=500,
+    blank=True
+)
+
     def __str__(self):
         return self.title
 
