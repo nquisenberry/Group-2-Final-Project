@@ -78,17 +78,34 @@
                     
                     <!-- Where to Watch -->
 
-                    {% if movie.justwatch_url %}
-                        <a
-                            href="{{ movie.justwatch_url }}"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="nav-button"
-                        >
-                            Where to Watch ↗
-                        </a>
-                    {% endif %}
+                    <!-- Where to Watch -->
 
+{% if user.is_authenticated %}
+
+    {% if movie.justwatch_url %}
+        <a
+            href="{{ movie.justwatch_url }}"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="nav-button"
+        >
+            Where to Watch ↗
+        </a>
+    {% endif %}
+
+{% else %}
+
+    <p>Create an account or log in to find out where to watch this movie.</p>
+
+    <a href="/register/" class="nav-button">
+        Create Account
+    </a>
+
+    <a href="/login/" class="nav-button">
+        Login
+    </a>
+
+{% endif %}
                     <!-- Favorites -->
 
                     {% if is_favorite %}
